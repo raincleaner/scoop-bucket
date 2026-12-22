@@ -1,13 +1,13 @@
 {
-    "version": "2.26.0",
+    "version": "2.27.0",
     "description": "Windows 10/11 cleanup tool that shows what it found and why before deleting. Free version with no ads; optional Pro.",
     "homepage": "https://raincleaner.eu",
     "license": "Freeware",
     "notes": "The Windows builds are code-signed by Where2Go LTD. SHA-256 hashes: https://raincleaner.eu/trust",
     "architecture": {
         "64bit": {
-            "url": "https://raincleaner.eu/download/2.26.0/RainCleaner-portable-2.26.0.zip",
-            "hash": "444eb3d0182d42850a7e2dc85e18d24c3cd8fa13f156f79bc7977787f4d6e901"
+            "url": "https://raincleaner.eu/download/2.27.0/RainCleaner-portable-2.27.0.zip",
+            "hash": "05fd511ceaf09620d477ee41d20165dd56ff467f124dda3ea920ac59ed7248ca"
         }
     },
     "shortcuts": [
