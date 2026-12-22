@@ -1,30 +1,26 @@
 {
-    "version": "1.0.0",
-    "description": "Windows driver backup, recovery and official-source updates. Free version with optional Pro.",
+    "version": "2.2.0",
+    "description": "Backs up Windows drivers before a reinstall, explains Device Manager codes and finds driver updates at official sources.",
     "homepage": "https://raincleaner.eu/driver",
-    "license": "Freeware",
-    "notes": "The Windows builds are not code-signed yet. Check the SHA-256 hashes at https://raincleaner.eu/driver",
+    "license": {
+        "identifier": "Freemium",
+        "url": "https://raincleaner.eu/terms"
+    },
     "architecture": {
         "64bit": {
-            "url": "https://raincleaner.eu/download/driver/RainDriver-1.0.0-win10-11-x64.exe#/RainDriver.exe",
-            "hash": "7a3f2d85218b7cf51cd03d34569e50f9d38a1198f69b1096b4f24d5e3f45542b"
+            "url": "https://raincleaner.eu/download/driver/RainDriver-2.2.0-win10-11-x64.exe#/RainDriver.exe",
+            "hash": "4595c1cf033a48f2a07ed834a80192dc787d779bd009fe7b28e0649440c6256a"
+        },
+        "32bit": {
+            "url": "https://raincleaner.eu/download/driver/RainDriver-2.2.0-win10-x86.exe#/RainDriver.exe",
+            "hash": "1c52e2163d935292d7cf96f6cd890e143d718086a2b86f7dc33216e45a6763b0"
         }
     },
+    "bin": "RainDriver.exe",
     "shortcuts": [
         [
             "RainDriver.exe",
             "Rain Driver"
         ]
-    ],
-    "checkver": {
-        "url": "https://raincleaner.eu/driver",
-        "regex": "Version ([\\d.]+)"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://raincleaner.eu/download/driver/RainDriver-$version-win10-11-x64.exe#/RainDriver.exe"
-            }
-        }
-    }
+    ]
 }
